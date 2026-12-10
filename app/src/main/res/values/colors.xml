@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Marca y superficies -->
+    <color name="pet_primary">#2E7D6B</color>
+    <color name="pet_on_primary">#FFFFFF</color>
+    <color name="pet_primary_container">#CDEFE5</color>
+    <color name="pet_on_primary_container">#07382D</color>
+
+    <color name="pet_secondary">#B8662A</color>
+    <color name="pet_on_secondary">#FFFFFF</color>
+    <color name="pet_secondary_container">#FFDBC8</color>
+    <color name="pet_on_secondary_container">#3A1600</color>
+
+    <color name="pet_background">#F3F8F5</color>
+    <color name="pet_on_background">#16241F</color>
+    <color name="pet_surface">#FFFFFF</color>
+    <color name="pet_on_surface">#16241F</color>
+    <color name="pet_surface_variant">#E2ECE7</color>
+    <color name="pet_on_surface_variant">#4A5F56</color>
+    <color name="pet_outline">#A2B4AB</color>
+    <color name="pet_outline_variant">#D5E2DC</color>
+
+    <color name="pet_surface_container_lowest">#FFFFFF</color>
+    <color name="pet_surface_container_low">#F8FBF9</color>
+    <color name="pet_surface_container">#F1F6F3</color>
+    <color name="pet_surface_container_high">#EBF1EE</color>
+    <color name="pet_surface_container_highest">#E4ECE7</color>
+    <color name="pet_surface_bright">#FFFFFF</color>
+    <color name="pet_surface_dim">#D6E1DB</color>
+
+    <color name="pet_inverse_surface">#2B3733</color>
+    <color name="pet_inverse_on_surface">#EDF5F1</color>
+    <color name="pet_inverse_primary">#8ED8C2</color>
+
+    <color name="pet_error">#BA1A1A</color>
+    <color name="pet_on_error">#FFFFFF</color>
+    <color name="pet_error_container">#FFDAD6</color>
+    <color name="pet_on_error_container">#410002</color>
+
+    <!-- Estados del cuidado -->
+    <color name="pet_pending_container">#FFE3B3</color>
+    <color name="pet_on_pending_container">#4A2C00</color>
+
+    <color name="pet_done">#1F6B57</color>
+    <color name="pet_done_container">#C8F0E2</color>
+    <color name="pet_on_done_container">#002019</color>
+
+    <!-- Imágenes y decoración -->
+    <color name="pet_image_placeholder">#DCE8E2</color>
+    <color name="pet_launcher_background">#2E7D6B</color>
+</resources>

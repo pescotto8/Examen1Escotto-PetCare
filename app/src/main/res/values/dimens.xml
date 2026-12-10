@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen">16dp</dimen>
+    <dimen name="margen_pequeno">8dp</dimen>
+    <dimen name="margen_minimo">4dp</dimen>
+    <dimen name="card_radio">16dp</dimen>
+    <dimen name="card_elevacion">1dp</dimen>
+    <dimen name="miniatura">64dp</dimen>
+    <dimen name="imagen_detalle">220dp</dimen>
+    <dimen name="imagen_opcion">72dp</dimen>
+    <dimen name="icono_pequeno">16dp</dimen>
+    <dimen name="icono_detalle">22dp</dimen>
+    <dimen name="texto_nombre">17sp</dimen>
+    <dimen name="texto_tipo">14sp</dimen>
+    <dimen name="texto_fecha">12sp</dimen>
+    <dimen name="texto_estado">11sp</dimen>
+    <dimen name="texto_etiqueta">12sp</dimen>
+    <dimen name="texto_valor">16sp</dimen>
+    <dimen name="texto_titulo_detalle">24sp</dimen>
+</resources>

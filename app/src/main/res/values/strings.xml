@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">PetCare</string>
+
+    <!-- Listado -->
+    <string name="resumen_estados">%1$d pendientes · %2$d realizados</string>
+    <string name="anadir_cuidado">Añadir cuidado</string>
+    <string name="cuidados_ordenados">Cuidados ordenados</string>
+    <string name="cuidado_anadido">Cuidado de %s añadido</string>
+    <string name="lista_vacia">Todavía no hay cuidados registrados</string>
+
+    <!-- Estados -->
+    <string name="pendiente">Pendiente</string>
+    <string name="realizado">Realizado</string>
+
+    <!-- Formulario -->
+    <string name="nuevo_cuidado">Nuevo cuidado</string>
+    <string name="datos_cuidado">Datos del cuidado</string>
+    <string name="nombre_mascota">Nombre de la mascota *</string>
+    <string name="tipo_cuidado">Tipo de cuidado *</string>
+    <string name="fecha">Fecha *</string>
+    <string name="hora">Hora *</string>
+    <string name="notas_opcional">Notas (opcional)</string>
+    <string name="imagen">Imagen *</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="campos_obligatorios">Los campos con * son obligatorios.</string>
+    <string name="guardar">Guardar</string>
+    <string name="titulo_tipo">Tipo de cuidado</string>
+    <string name="titulo_imagen">Selecciona una imagen</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="error_obligatorio">Campo obligatorio</string>
+    <string name="error_nombre">Escribe el nombre de la mascota</string>
+    <string name="error_tipo">Elige el tipo de cuidado</string>
+    <string name="error_fecha">Elige la fecha del cuidado</string>
+    <string name="error_hora">Elige la hora del cuidado</string>
+    <string name="error_imagen">Selecciona una imagen para el cuidado</string>
+
+    <!-- Tipos de cuidado -->
+    <string-array name="tipos_cuidado">
+        <item>Paseo</item>
+        <item>Alimentación</item>
+        <item>Medicación</item>
+        <item>Veterinario</item>
+        <item>Higiene</item>
+        <item>Juego</item>
+    </string-array>
+
+    <!-- Imágenes disponibles (mismo orden que en NuevoCuidadoActivity) -->
+    <string-array name="nombres_imagenes">
+        <item>Perro</item>
+        <item>Gato</item>
+        <item>Loro</item>
+        <item>Conejo</item>
+        <item>Tortuga</item>
+        <item>Hámster</item>
+    </string-array>
+
+    <!-- Detalle -->
+    <string name="detalle_cuidado">Detalle del cuidado</string>
+    <string name="tipo_cuidado_etiqueta">Tipo de cuidado</string>
+    <string name="fecha_etiqueta">Fecha</string>
+    <string name="hora_etiqueta">Hora</string>
+    <string name="notas_etiqueta">Notas</string>
+    <string name="sin_notas">Sin notas</string>
+    <string name="marcar_realizado">Marcar como realizado</string>
+    <string name="marcar_pendiente">Marcar como pendiente</string>
+    <string name="confirmar_cambio">Cambiar estado</string>
+    <string name="confirmar_cambio_mensaje">¿Quieres marcar el cuidado de %1$s como %2$s?</string>
+    <string name="estado_actualizado">Estado actualizado: %s</string>
+
+    <!-- Accesibilidad -->
+    <string name="imagen_mascota">Imagen de la mascota</string>
+</resources>

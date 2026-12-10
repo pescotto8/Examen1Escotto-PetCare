@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Examen1Escotto" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pet_primary</item>
+        <item name="colorOnPrimary">@color/pet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/pet_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/pet_on_primary_container</item>
+        <item name="colorSecondary">@color/pet_secondary</item>
+        <item name="colorOnSecondary">@color/pet_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/pet_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/pet_on_secondary_container</item>
+        <item name="android:colorBackground">@color/pet_background</item>
+        <item name="colorOnBackground">@color/pet_on_background</item>
+        <item name="colorSurface">@color/pet_surface</item>
+        <item name="colorOnSurface">@color/pet_on_surface</item>
+        <item name="colorSurfaceVariant">@color/pet_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/pet_on_surface_variant</item>
+        <item name="colorOutline">@color/pet_outline</item>
+        <item name="colorOutlineVariant">@color/pet_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/pet_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/pet_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/pet_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/pet_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/pet_surface_container_highest</item>
+        <item name="colorSurfaceBright">@color/pet_surface_bright</item>
+        <item name="colorSurfaceDim">@color/pet_surface_dim</item>
+        <item name="colorSurfaceInverse">@color/pet_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/pet_inverse_on_surface</item>
+        <item name="colorPrimaryInverse">@color/pet_inverse_primary</item>
+        <item name="colorError">@color/pet_error</item>
+        <item name="colorOnError">@color/pet_on_error</item>
+        <item name="colorErrorContainer">@color/pet_error_container</item>
+        <item name="colorOnErrorContainer">@color/pet_on_error_container</item>
+    </style>
+
+    <!-- Estilos reutilizables -->
+    <style name="PetCare.Etiqueta" parent="">
+        <item name="android:textSize">@dimen/texto_etiqueta</item>
+        <item name="android:textColor">@color/pet_on_surface_variant</item>
+    </style>
+
+    <style name="PetCare.Valor" parent="">
+        <item name="android:textSize">@dimen/texto_valor</item>
+        <item name="android:textColor">@color/pet_on_surface</item>
+    </style>
+
+    <style name="PetCare.Estado" parent="">
+        <item name="android:paddingStart">@dimen/margen_pequeno</item>
+        <item name="android:paddingEnd">@dimen/margen_pequeno</item>
+        <item name="android:paddingTop">@dimen/margen_minimo</item>
+        <item name="android:paddingBottom">@dimen/margen_minimo</item>
+        <item name="android:textSize">@dimen/texto_estado</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
